@@ -52,7 +52,7 @@
 						Bundle-Name:            Bundle ${project.groupId} : ${project.artifactId}
 						Bundle-SymbolicName:    ${bnd-bundle-name}
 						Export-Package: 		mutiny.zero.flow.*;-noimport:=true
-						Bundle-Version:         ${version}
+						Bundle-Version:         ${project.version}
 						-noimportjava:          true;
 						-nouses:                true;
 						]]>
